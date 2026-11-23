@@ -1,106 +1,70 @@
-========================================================
+====================================================
  COMMUNITY NEWSPAPER EDITORIAL DESK - CA 3
  Himanshu Gupta | Roll 52 | Units IV - V (Reuse & Delete)
-========================================================
-[PERSISTENCE] Restored 1 article(s) from data/articles.dat.
+====================================================
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
 8. Exit
 --------------------------------------
 Enter choice (1-8): 
-========================================================
- ALL EDITORIAL ARTICLES (1 SAVED)
-========================================================
-----------------------------------------
-Type       : Local News
-Article ID : 101
-Title      : Sector 4 Mega Cleanliness Drive
-Reporter   : Neha Sharma
-Word Count : 480
-Location   : Sector 4 Main Market
-----------------------------------------
+No articles found! Database is empty.
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
 8. Exit
 --------------------------------------
 Enter choice (1-8): 
-Enter News Article ID: Enter Article Title        : Enter Reporter Name        : Enter Word Count           : Enter News Location/Sector : 
-[SUCCESS] News Article 103 added and saved to binary file!
+Enter Article ID: Enter Title       : Enter Reporter    : Enter Word Count  : Enter Location    : 
+[SUCCESS] Article 103 added and saved to disk!
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
 8. Exit
 --------------------------------------
 Enter choice (1-8): 
-Enter Feature Article ID: Enter Article Title        : Enter Reporter Name        : Enter Word Count           : Enter Feature Theme        : 
-[SUCCESS] Feature Article 104 added and saved to binary file!
+Enter Article ID: Enter Title       : Enter Reporter    : Enter Word Count  : Enter Theme       : 
+[SUCCESS] Article 104 added and saved to disk!
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
 8. Exit
 --------------------------------------
 Enter choice (1-8): 
-========================================================
- ALL EDITORIAL ARTICLES (3 SAVED)
-========================================================
-----------------------------------------
-Type       : Local News
-Article ID : 101
-Title      : Sector 4 Mega Cleanliness Drive
-Reporter   : Neha Sharma
-Word Count : 480
-Location   : Sector 4 Main Market
-----------------------------------------
-
-----------------------------------------
-Type       : Local News
-Article ID : 103
-Title      : Youth Coding Hackathon
-Reporter   : Vikram Singhania
-Word Count : 350
-Location   : City Science Centre
-----------------------------------------
-
-----------------------------------------
-Type       : Editorial Feature
-Article ID : 104
-Title      : Preserving Historic Clock Tower
-Reporter   : Ananya Patel
-Word Count : 750
-Theme      : Heritage Architecture
-----------------------------------------
+================ ALL ARTICLES (2 SAVED) ================
+[News] ID: 103 | Title: Youth Coding Hackathon | Reporter: Vikram Singhania | Words: 350 | Location: City Science Centre
+[Feature] ID: 104 | Title: Preserving Historic Clock Tower | Reporter: Ananya Patel | Words: 750 | Theme: Heritage Architecture
+======================================================
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
@@ -109,20 +73,13 @@ Theme      : Heritage Architecture
 Enter choice (1-8): 
 Enter Article ID to search: 
 [RECORD FOUND]
-----------------------------------------
-Type       : Local News
-Article ID : 103
-Title      : Youth Coding Hackathon
-Reporter   : Vikram Singhania
-Word Count : 350
-Location   : City Science Centre
-----------------------------------------
+[News] ID: 103 | Title: Youth Coding Hackathon | Reporter: Vikram Singhania | Words: 350 | Location: City Science Centre
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
@@ -130,180 +87,95 @@ Location   : City Science Centre
 --------------------------------------
 Enter choice (1-8): 
 Enter Article ID to update: 
-Current Article Details:
-----------------------------------------
-Type       : Local News
-Article ID : 103
-Title      : Youth Coding Hackathon
-Reporter   : Vikram Singhania
-Word Count : 350
-Location   : City Science Centre
-----------------------------------------
+Current Details:
+[News] ID: 103 | Title: Youth Coding Hackathon | Reporter: Vikram Singhania | Words: 350 | Location: City Science Centre
 
-Enter Updated Details:
-Enter New Title            : Enter New Reporter Name    : Enter New Word Count       : Enter New News Location    : 
-Are you sure you want to save these changes to disk? (y/n): 
-[CONFIRMED] Article 103 successfully updated and saved!
+Enter New Details:
+Enter Title       : Enter Reporter    : Enter Word Count  : Enter Location    : 
+Are you sure you want to save changes? (y/n): 
+[CONFIRMED] Article 103 successfully updated!
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
 8. Exit
 --------------------------------------
 Enter choice (1-8): 
-========================================================
- ALL EDITORIAL ARTICLES (3 SAVED)
-========================================================
-----------------------------------------
-Type       : Local News
-Article ID : 101
-Title      : Sector 4 Mega Cleanliness Drive
-Reporter   : Neha Sharma
-Word Count : 480
-Location   : Sector 4 Main Market
-----------------------------------------
-
-----------------------------------------
-Type       : Local News
-Article ID : 103
-Title      : Youth Coding Mega Hackathon
-Reporter   : Vikram Singhania
-Word Count : 400
-Location   : City Science Auditorium
-----------------------------------------
-
-----------------------------------------
-Type       : Editorial Feature
-Article ID : 104
-Title      : Preserving Historic Clock Tower
-Reporter   : Ananya Patel
-Word Count : 750
-Theme      : Heritage Architecture
-----------------------------------------
+================ ALL ARTICLES (2 SAVED) ================
+[News] ID: 103 | Title: Youth Coding Mega Hackathon | Reporter: Vikram Singhania | Words: 400 | Location: City Science Auditorium
+[Feature] ID: 104 | Title: Preserving Historic Clock Tower | Reporter: Ananya Patel | Words: 750 | Theme: Heritage Architecture
+======================================================
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
 8. Exit
 --------------------------------------
 Enter choice (1-8): 
-Enter Article ID to DELETE: 
-Article to be deleted:
-----------------------------------------
-Type       : Editorial Feature
-Article ID : 104
-Title      : Preserving Historic Clock Tower
-Reporter   : Ananya Patel
-Word Count : 750
-Theme      : Heritage Architecture
-----------------------------------------
+Enter Article ID to delete: 
+Article to delete:
+[Feature] ID: 104 | Title: Preserving Historic Clock Tower | Reporter: Ananya Patel | Words: 750 | Theme: Heritage Architecture
 
-[WARNING] Are you sure you want to PERMANENTLY delete Article 104? (y/n): 
-[SUCCESS] Article 104 permanently deleted from memory and disk!
+[WARNING] Permanently delete Article 104? (y/n): 
+[SUCCESS] Article 104 deleted from memory and disk!
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
 8. Exit
 --------------------------------------
 Enter choice (1-8): 
-========================================================
- ALL EDITORIAL ARTICLES (2 SAVED)
-========================================================
-----------------------------------------
-Type       : Local News
-Article ID : 101
-Title      : Sector 4 Mega Cleanliness Drive
-Reporter   : Neha Sharma
-Word Count : 480
-Location   : Sector 4 Main Market
-----------------------------------------
-
-----------------------------------------
-Type       : Local News
-Article ID : 103
-Title      : Youth Coding Mega Hackathon
-Reporter   : Vikram Singhania
-Word Count : 400
-Location   : City Science Auditorium
-----------------------------------------
+================ ALL ARTICLES (1 SAVED) ================
+[News] ID: 103 | Title: Youth Coding Mega Hackathon | Reporter: Vikram Singhania | Words: 400 | Location: City Science Auditorium
+======================================================
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
 8. Exit
 --------------------------------------
 Enter choice (1-8): 
-========================================================
- CA 3 ADVANCED OOP DEMONSTRATION (UNITS IV - V)
-========================================================
+================ CA 3 DEMO FOR VIVA ================
+1. Polymorphic Display (<< operator):
+[News] ID: 901 | Title: City Council Budget | Reporter: Ramesh Sen | Words: 420 | Location: Town Hall
+[Feature] ID: 902 | Title: Pottery Revival | Reporter: Sunita Roy | Words: 650 | Theme: Folk Arts
 
---- 1. Polymorphism via Base Class Pointers (Late Binding) ---
-Base pointer pointing to NewsArticle:
-----------------------------------------
-Type       : Local News
-Article ID : 901
-Title      : City Council Budget Meet
-Reporter   : Ramesh Sen
-Word Count : 420
-Location   : Town Hall
-----------------------------------------
-
-Base pointer pointing to FeatureArticle:
-----------------------------------------
-Type       : Editorial Feature
-Article ID : 902
-Title      : Traditional Pottery Revival
-Reporter   : Sunita Roy
-Word Count : 650
-Theme      : Folk Arts
-----------------------------------------
-
---- 2. Operator Overloading Demonstration ---
-[Operator ==]: Comparing poly1 and poly2 by ID: IDs are DIFFERENT (901 != 902). [Verified PASS]
-
-[Operator <]: Comparing word counts (420 vs 650):
- City Council Budget Meet (420 words) is SHORTER than Traditional Pottery Revival (650 words). [Verified PASS]
-
-[Operator +]: Combining word counts of two articles:
- Total Combined Word Count: 1070 words (420 + 650). [Verified PASS]
-
---- 3. Type Conversion Demonstration (Class to Basic) ---
- Implicitly converted Article object to int (word count): 420 words.
-
---- 4. Virtual Destructor & Dynamic Cleanup ---
- Dynamic objects safely deallocated with zero memory leaks.
-========================================================
+2. Overloaded == Operator (Compare IDs): IDs are different (901 != 902) [PASS]
+3. Overloaded < Operator (Compare Words): a1 has fewer words than a2 (420 < 650) [PASS]
+4. Overloaded + Operator (Sum Words): Total Words = 1070 words (420 + 650 = 1070) [PASS]
+5. Type Conversion (Article to int): Extracted = 420 words [PASS]
+6. Virtual Destructor Cleanup: Dynamic memory deallocated cleanly with zero leaks! [PASS]
+====================================================
 
 ---------------- MENU ----------------
-1. Add News Article (Derived Class 1)
-2. Add Feature Article (Derived Class 2)
+1. Add News Article (Derived 1)
+2. Add Feature Article (Derived 2)
 3. View All Articles (Polymorphism & <<)
-4. Search Article by ID (== Operator)
+4. Search Article by ID
 5. Update Article (Confirmed Safe Update)
 6. Delete Article (Confirmed Safe Delete)
 7. Demonstrate Operators, Types & Polymorphism
 8. Exit
 --------------------------------------
 Enter choice (1-8): 
-Program closed. All changes saved in data/articles.dat.
+Program closed. All data safely saved in data/articles.dat.
