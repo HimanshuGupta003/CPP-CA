@@ -1,406 +1,141 @@
-==========================================================
- COMMUNITY NEWSPAPER EDITORIAL DESK - CA 4 (FINAL)
- Himanshu Gupta | Roll 52 | Unit VI: Exceptions, Templates & STL
-==========================================================
+=== COMMUNITY NEWSPAPER EDITORIAL DESK (CA 4) ===
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-[EXCEPTION CAUGHT] Database is empty! Add articles first.
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: [EXCEPTION] Database is empty!
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID: 
-[EXCEPTION CAUGHT] Article ID must be positive!
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter Article ID: [EXCEPTION] Article ID must be positive!
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID: Enter Title       : Enter Reporter    : Enter Word Count  : Enter Location    : 
-[SUCCESS] Article 101 added and saved to disk!
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter Article ID: Enter Title       : Enter Reporter    : Enter Word Count  : Enter Location    : [SUCCESS] Article 101 saved!
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID: Enter Title       : Enter Reporter    : Enter Word Count  : 
-[EXCEPTION CAUGHT] Word count must be greater than 0!
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter Article ID: Enter Title       : Enter Reporter    : Enter Word Count  : [EXCEPTION] Word count must be > 0!
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID: Enter Title       : Enter Reporter    : Enter Word Count  : Enter Theme       : 
-[SUCCESS] Article 102 added and saved to disk!
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter Article ID: Enter Title       : Enter Reporter    : Enter Word Count  : Enter Theme       : [SUCCESS] Article 102 saved!
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID: Enter Title       : Enter Reporter    : Enter Word Count  : Enter Location    : 
-[SUCCESS] Article 103 added and saved to disk!
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter Article ID: Enter Title       : Enter Reporter    : Enter Word Count  : Enter Location    : [SUCCESS] Article 103 saved!
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID: 
-[EXCEPTION CAUGHT] Duplicate ID! Article already exists.
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter Article ID: [EXCEPTION] Duplicate ID! Already exists.
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-================ ALL ARTICLES (3 SAVED) ================
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+======= ALL ARTICLES (3) =======
 [News] ID: 101 | Title: City Council Budget Meet | Reporter: Ramesh Sen | Words: 650 | Location: Town Hall
 [Feature] ID: 102 | Title: Traditional Pottery Revival | Reporter: Sunita Roy | Words: 420 | Theme: Folk Arts
 [News] ID: 103 | Title: Youth Coding Hackathon | Reporter: Vikram Singhania | Words: 800 | Location: Science Centre
-----------------------------------------------------------
-[STL count_if Stats] News: 2 | Features: 1 | Long (>=500 words): 2
-==========================================================
+[STL count_if] News: 2 | Features: 1 | Long (>=500w): 2
+====================================
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID to search: 
-[FOUND via STL find_if]
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter ID to search: [FOUND]
 [Feature] ID: 102 | Title: Traditional Pottery Revival | Reporter: Sunita Roy | Words: 420 | Theme: Folk Arts
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID to search: 
-[EXCEPTION CAUGHT] Article not found!
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter ID to search: [EXCEPTION] Article not found!
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID to update: 
-Current Details:
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter ID to update: Current:
 [Feature] ID: 102 | Title: Traditional Pottery Revival | Reporter: Sunita Roy | Words: 420 | Theme: Folk Arts
-
 Enter New Details:
-Enter Title       : Enter Reporter    : Enter Word Count  : Enter Theme       : 
-Save changes permanently? (y/n): 
-[CONFIRMED] Article 102 updated!
+Enter Title       : Enter Reporter    : Enter Word Count  : Enter Theme       : Save changes? (y/n): [CONFIRMED] Updated!
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-[STL sort] Articles sorted from shortest to longest word count!
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: [STL sort] Sorted by Word Count!
 
-================ ALL ARTICLES (3 SAVED) ================
+======= ALL ARTICLES (3) =======
 [Feature] ID: 102 | Title: Pottery Revival Updated | Reporter: Sunita Roy | Words: 480 | Theme: Folk Arts
 [News] ID: 101 | Title: City Council Budget Meet | Reporter: Ramesh Sen | Words: 650 | Location: Town Hall
 [News] ID: 103 | Title: Youth Coding Hackathon | Reporter: Vikram Singhania | Words: 800 | Location: Science Centre
-----------------------------------------------------------
-[STL count_if Stats] News: 2 | Features: 1 | Long (>=500 words): 2
-==========================================================
+[STL count_if] News: 2 | Features: 1 | Long (>=500w): 2
+====================================
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID to delete: 
-Article to delete:
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter ID to delete: Delete:
 [News] ID: 103 | Title: Youth Coding Hackathon | Reporter: Vikram Singhania | Words: 800 | Location: Science Centre
+Are you sure? (y/n): [CANCELLED] Preserved.
 
-[WARNING] Permanently delete Article 103? (y/n): 
-[CANCELLED] Article preserved.
-
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Enter Article ID to delete: 
-Article to delete:
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+Enter ID to delete: Delete:
 [News] ID: 103 | Title: Youth Coding Hackathon | Reporter: Vikram Singhania | Words: 800 | Location: Science Centre
+Are you sure? (y/n): [DELETED] Saved in Undo stack (Use Option 8 to restore).
 
-[WARNING] Permanently delete Article 103? (y/n): 
-[SUCCESS] Article 103 deleted! (Use Option 8 to Undo)
-
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-================ ALL ARTICLES (2 SAVED) ================
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+======= ALL ARTICLES (2) =======
 [Feature] ID: 102 | Title: Pottery Revival Updated | Reporter: Sunita Roy | Words: 480 | Theme: Folk Arts
 [News] ID: 101 | Title: City Council Budget Meet | Reporter: Ramesh Sen | Words: 650 | Location: Town Hall
-----------------------------------------------------------
-[STL count_if Stats] News: 1 | Features: 1 | Long (>=500 words): 1
-==========================================================
+[STL count_if] News: 1 | Features: 1 | Long (>=500w): 1
+====================================
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-[UNDO SUCCESS] Restored Article ID 103 (Youth Coding Hackathon)!
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: [UNDO SUCCESS] Restored Article ID 103!
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-[EXCEPTION CAUGHT] Undo Stack is empty! Nothing to restore.
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: [EXCEPTION] Undo stack is empty!
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-================ ALL ARTICLES (3 SAVED) ================
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+======= ALL ARTICLES (3) =======
 [Feature] ID: 102 | Title: Pottery Revival Updated | Reporter: Sunita Roy | Words: 480 | Theme: Folk Arts
 [News] ID: 101 | Title: City Council Budget Meet | Reporter: Ramesh Sen | Words: 650 | Location: Town Hall
 [News] ID: 103 | Title: Youth Coding Hackathon | Reporter: Vikram Singhania | Words: 800 | Location: Science Centre
-----------------------------------------------------------
-[STL count_if Stats] News: 2 | Features: 1 | Long (>=500 words): 2
-==========================================================
+[STL count_if] News: 2 | Features: 1 | Long (>=500w): 2
+====================================
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-[EXPORTED] CSV saved to data/articles_export.csv
-[BACKUP]   Binary backup saved to data/articles_backup.dat
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: [EXPORTED] Saved to data/articles_export.csv
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-================ CA 4 VIVA DEMO (UNIT VI) ================
-1. Function Template getLarger<int>(420, 650) = 650
-2. Function Template getLarger<string>("Arts", "News") = News
-3. Class Template UndoStack<Record> size = 0
-4. STL list<string> Activity Log (9 events):
-   -> Program Started (Loaded 0 articles)
-   -> Added News ID 101
-   -> Added Feature ID 102
-   -> Added News ID 103
-   -> Updated ID 102
-   -> Sorted articles by Word Count
-   -> Deleted ID 103 (Pushed to UndoStack)
-   -> Restored deleted ID 103 from UndoStack
-   -> Exported CSV & Created Binary Backup
-==========================================================
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
+--- CA 4 VIVA DEMO ---
+Function Template getLarger<int>(420, 650) = 650
+Class Template UndoStack size = 0
+STL list<string> Activity Log:
+ -> Loaded 0 articles
+ -> Added ID 101
+ -> Added ID 102
+ -> Added ID 103
+ -> Updated ID 102
+ -> Sorted by Word Count
+ -> Deleted ID 103
+ -> Restored ID 103
+ -> Exported CSV
 
------------------- MENU ------------------
-1.  Add News Article (Derived 1)
-2.  Add Feature Article (Derived 2)
-3.  View All Articles & Stats (STL count_if)
-4.  Search Article by ID (STL find_if)
-5.  Update Article (Confirmed Safe Update)
-6.  Delete Article (Safe Delete -> UndoStack)
-7.  Sort Articles by Word Count (STL sort)
-8.  Undo Last Delete (Class Template)
-9.  Export to CSV & Binary Backup
-10. Viva Quick Demo (Templates & STL list Log)
-0.  Exit
-------------------------------------------
-Enter choice (0-10): 
-Program closed safely. Data saved in data/articles.dat.
+1.Add News  2.Add Feature  3.View All  4.Search  5.Update
+6.Delete    7.Sort Words   8.Undo Del  9.CSV     10.Demo  0.Exit
+Choice: 
