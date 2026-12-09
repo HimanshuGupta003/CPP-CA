@@ -1,0 +1,54 @@
+3
+1
+-5
+1
+101
+City Council Budget Meet
+Ramesh Sen
+650
+Town Hall
+1
+109
+Bad Words Story
+Test Reporter
+-20
+2
+102
+Traditional Pottery Revival
+Sunita Roy
+420
+Folk Arts
+1
+103
+Youth Coding Hackathon
+Vikram Singhania
+800
+Science Centre
+1
+101
+3
+4
+102
+4
+999
+5
+102
+Pottery Revival Updated
+Sunita Roy
+480
+Folk Arts
+y
+7
+6
+103
+n
+6
+103
+y
+3
+8
+8
+3
+9
+10
+0
